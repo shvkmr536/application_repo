@@ -1,1 +1,4 @@
 target
+.deps_cache/
+user/binaries/
+linux-custom/
