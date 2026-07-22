@@ -1,0 +1,2 @@
+#target_path             S3_source_path
+user/binaries/libjpeg s3://externals-artifacts/artifacts/my-app-1.0-SNAPSHOT.zip
